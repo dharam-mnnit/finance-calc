@@ -1,0 +1,33 @@
+{
+  "name": "fincalc-india",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "start": "node scripts/preview-server.mjs",
+    "test": "node --import tsx --test tests/engine.test.ts tests/quality.test.ts tests/release.test.ts",
+    "typecheck": "tsc --noEmit",
+    "dev": "next dev",
+    "audit:export": "node scripts/audit-export.mjs",
+    "verify": "npm run typecheck && npm test && npm run build && npm run audit:export && npm run verify:http && npm run audit:size",
+    "verify:http": "node scripts/verify-http.mjs",
+    "launch:check": "node scripts/launch-gate.mjs",
+    "audit:size": "node scripts/performance-budget.mjs",
+    "check:live": "node scripts/check-live.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "lucide-react": "^0.468.0",
+    "next": "16.5.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "tailwindcss": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}

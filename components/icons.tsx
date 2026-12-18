@@ -1,0 +1,3 @@
+import {TrendingUp,Landmark,PiggyBank,ShieldCheck,ReceiptText,Wallet,CalendarDays,ChartCandlestick,WalletCards,CreditCard,House,BriefcaseBusiness,Receipt,ChartNoAxesCombined,Shield,Users,Coins,Globe,Laptop,Calculator} from 'lucide-react';
+const icons={TrendingUp,Landmark,PiggyBank,ShieldCheck,ReceiptText,Wallet,CalendarDays,ChartCandlestick,WalletCards,CreditCard,House,BriefcaseBusiness,Receipt,ChartNoAxesCombined,Shield,Users,Coins,Globe,Laptop,Calculator};
+export function CategoryIcon({name,size=22}:{name:string;size?:number}){const Icon=icons[name as keyof typeof icons]||Calculator;return <Icon size={size} strokeWidth={1.8}/>}

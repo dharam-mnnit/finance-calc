@@ -1,0 +1,4 @@
+import type {Metadata} from 'next';
+import {site} from '../../lib/site';
+export const metadata:Metadata={title:'Contact',description:'Contact FinCalc India for corrections, feedback and privacy requests.',alternates:{canonical:'/contact/'}};
+export default function Page(){return <main className="shell detail"><article className="article policy"><h1>Contact</h1>{site.contactEmail?<><p>For calculator corrections, feedback and privacy requests, email <a href={'mailto:'+site.contactEmail}>{site.contactEmail}</a>.</p><p>When reporting a calculation, include the calculator name and non-sensitive example values. Do not send account numbers, tax identifiers, statements or personal financial data.</p></>:<p>This preview does not have a configured public support email. The owner must set a monitored address before public launch.</p>}</article></main>}
